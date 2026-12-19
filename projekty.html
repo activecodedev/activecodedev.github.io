@@ -293,6 +293,8 @@
   .pnum { font: italic 400 1rem var(--serif); color: var(--accent); }
   .proj .tag { margin: 0; }
   .proj h3 { font: 400 1.4rem/1.25 var(--serif); letter-spacing: -.015em; margin-bottom: .5rem; }
+  .plink { margin: 0 0 .7rem; font-size: .9rem; font-weight: 500; }
+  .plink a { color: var(--accent); }
   .desc { margin: 0 0 1rem; color: var(--muted); }
   .proj h4 { font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: var(--ink); margin: 0 0 .6rem; }
   .tasks { margin: 0 0 1.25rem; padding: 0; list-style: none; display: grid; gap: .45rem; }
@@ -347,7 +349,7 @@
       <h1 data-en="Projects I’ve <em>built</em>">Projekty, które <em>współtworzyłem</em></h1>
       <p class="lead" data-en="From requirements and process modelling, through architecture, to implementing logic and interfaces, integrating systems and testing. Here are the projects I worked on – what they were about and what I was responsible for.">Od analizy wymagań i modelowania procesów, przez architekturę, po implementację logiki i interfejsów, integracje systemów i testy. Poniżej projekty, w których brałem udział – o czym były i za co odpowiadałem.</p>
       <div class="stats">
-        <div><b>15</b><span data-en="projects">projektów</span></div>
+        <div><b>16</b><span data-en="projects">projektów</span></div>
         <div><b>5</b><span data-en="companies">firm</span></div>
         <div><b>14+</b><span data-en="years of experience">lat doświadczenia</span></div>
       </div>
@@ -357,7 +359,7 @@
   <nav class="filters" aria-label="Filtruj projekty według technologii" data-en-aria="Filter projects by technology">
     <div class="wrap">
       <span class="lbl" data-en="Technology">Technologia</span><button type="button" class="fbtn on" data-f="all" data-en="All" aria-pressed="true">Wszystkie</button><button type="button" class="fbtn" data-f="angular" aria-pressed="false">Angular</button><button type="button" class="fbtn" data-f="typescript" aria-pressed="false">TypeScript</button><button type="button" class="fbtn" data-f="net" aria-pressed="false">.NET</button><button type="button" class="fbtn" data-f="sql" aria-pressed="false">SQL</button><button type="button" class="fbtn" data-f="azure" aria-pressed="false">Azure</button><button type="button" class="fbtn" data-f="php" aria-pressed="false">PHP</button>
-      <span class="lbl" style="margin-left:auto" aria-live="polite"><span id="count">15</span> <span data-en="shown">widocznych</span></span>
+      <span class="lbl" style="margin-left:auto" aria-live="polite"><span id="count">16</span> <span data-en="shown">widocznych</span></span>
     </div>
   </nav>
 
@@ -365,16 +367,38 @@
     <section class="employer" aria-labelledby="c1">
       <div class="emp-head reveal">
         <div>
+          <p class="period" data-en="05.2026 – present">05.2026 – obecnie</p>
+          <h2 id="c1" data-en="Independent projects">Własne projekty</h2>
+          <p class="role" data-en="Designing and building my own products">Projektowanie i rozwój własnych produktów</p>
+        </div>
+        <p class="about" data-en="Working on my own projects, including buildfromwood.pl.">Praca nad własnymi projektami, w tym m.in. nad buildfromwood.pl.</p>
+      </div>
+      <div class="proj-grid">
+        <article class="proj card reveal" data-tags="angular typescript net">
+          <div class="proj-top"><span class="pnum">01</span><span class="tag" data-en="Lead role">Rola wiodąca</span></div>
+          <h3>buildfromwood.pl</h3>
+          <p class="plink"><a href="https://buildfromwood.pl" target="_blank" rel="noopener"><span data-en="Visit the site">Zobacz serwis</span> <span aria-hidden="true">↗</span></a></p>
+          <p class="desc" data-en="A website with ready-made plans showing how to build things out of wood yourself.">Serwis z gotowymi projektami pokazującymi, jak samodzielnie zrobić różne rzeczy z drewna.</p>
+          <h4 data-en="My contribution">Mój udział</h4>
+          <ul class="tasks"><li data-en="Designing and building the whole service – Angular frontend and .NET backend.">Zaprojektowanie i realizacja całego serwisu – frontend w Angularze i backend w .NET.</li></ul>
+          <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET 11</li><li>Angular</li><li>TypeScript</li><li>Tailwind CSS</li></ul>
+        </article>
+      </div>
+    </section>
+    <section class="employer" aria-labelledby="c2">
+      <div class="emp-head reveal">
+        <div>
           <p class="period">05.2025 – 04.2026</p>
-          <h2 id="c1">Comarch</h2>
+          <h2 id="c2">Comarch</h2>
           <p class="role">Frontend Developer</p>
         </div>
         <p class="about" data-en="Design, delivery and development of an Angular and TypeScript application.">Projektowanie, realizacja i rozwój aplikacji opartej o Angular i TypeScript.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="angular typescript">
-          <div class="proj-top"><span class="pnum">01</span></div>
+          <div class="proj-top"><span class="pnum">02</span></div>
           <h3 data-en="New PUE ZUS platform">Nowy system PUE ZUS</h3>
+          
           <p class="desc" data-en="A new version of PUE ZUS – the e-services platform of the Polish Social Insurance Institution.">Nowa wersja istniejącego systemu PUE ZUS – platformy usług elektronicznych Zakładu Ubezpieczeń Społecznych.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing and extending the frontend layer based on the prepared business analysis.">Projektowanie i rozbudowa aplikacji w warstwie frontendowej na podstawie przygotowanej wcześniej analizy.</li></ul>
@@ -382,19 +406,20 @@
         </article>
       </div>
     </section>
-    <section class="employer" aria-labelledby="c2">
+    <section class="employer" aria-labelledby="c3">
       <div class="emp-head reveal">
         <div>
           <p class="period">01.2024 – 04.2025</p>
-          <h2 id="c2">ITMAGINATION</h2>
+          <h2 id="c3">ITMAGINATION</h2>
           <p class="role" data-en="Software Engineer">Inżynier oprogramowania</p>
         </div>
         <p class="about" data-en="Design, delivery and development of applications built on .NET, Angular and TypeScript.">Projektowanie, realizacja i rozwój aplikacji opartych o .NET, Angular i TypeScript.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="angular typescript net sql">
-          <div class="proj-top"><span class="pnum">02</span></div>
+          <div class="proj-top"><span class="pnum">03</span></div>
           <h3 data-en="GDPR compliance system for the banking sector">System realizujący wymogi RODO (GDPR) dla sektora bankowego</h3>
+          
           <p class="desc" data-en="A large project integrating with every system in the bank. It collects and aggregates data about customers and employees. An Angular application shows in which systems a given person’s data is stored and exactly what it contains. It also supports anonymisation – sending deletion requests to every system holding the data.">Duży projekt integrujący się ze wszystkimi systemami banku. Pobiera i agreguje dane o klientach i pracownikach. Aplikacja w Angularze pokazuje, w których systemach znajdują się dane wybranej osoby i jakie dokładnie informacje tam są. Umożliwia też anonimizację – wysłanie do systemów przechowujących dane prośby o ich usunięcie.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing and extending both frontend and backend layers based on the prepared analysis.">Projektowanie i rozbudowa aplikacji w warstwie frontendowej i backendowej na podstawie przygotowanej analizy.</li><li data-en="Designing multiple integration methods: SOAP, stored procedures, REST API, e-mail.">Zaprojektowanie różnych sposobów integracji: SOAP, procedury składowane, REST API, e-mail.</li><li data-en="Building the application for browsing the aggregated data.">Napisanie aplikacji do przeglądania agregatów danych.</li></ul>
@@ -402,19 +427,20 @@
         </article>
       </div>
     </section>
-    <section class="employer" aria-labelledby="c3">
+    <section class="employer" aria-labelledby="c4">
       <div class="emp-head reveal">
         <div>
           <p class="period">10.2022 – 12.2023</p>
-          <h2 id="c3">Lemisoft</h2>
+          <h2 id="c4">Lemisoft</h2>
           <p class="role" data-en="Software Engineer">Inżynier oprogramowania</p>
         </div>
         <p class="about" data-en="Design, delivery and development of Angular and TypeScript applications.">Projektowanie, realizacja i rozwój aplikacji opartych o Angular i TypeScript.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="angular typescript">
-          <div class="proj-top"><span class="pnum">03</span></div>
+          <div class="proj-top"><span class="pnum">04</span></div>
           <h3 data-en="Application management system for the Chief Sanitary Inspectorate">System zarządzania wnioskami dla Głównego Inspektoratu Sanitarnego</h3>
+          
           <p class="desc" data-en="A solution for the Food Safety Department where companies file applications to bring new food products to market. The form depends on the product type and purpose. Micro-frontend architecture.">Rozwiązanie dla departamentu bezpieczeństwa żywności, w którym firmy wypełniają wnioski o wprowadzenie nowych produktów spożywczych na rynek. Rodzaj wniosku zależy od typu i przeznaczenia produktu. Architektura oparta o mikrofrontendy.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing and extending the frontend application.">Projektowanie i rozbudowa aplikacji w warstwie frontendowej.</li><li data-en="Integration with the National Node (Węzeł Krajowy) – sign-in via ePUAP and other methods.">Integracja z Węzłem Krajowym – logowanie do systemu przez ePUAP i inne metody.</li></ul>
@@ -422,83 +448,92 @@
         </article>
       </div>
     </section>
-    <section class="employer" aria-labelledby="c12">
+    <section class="employer" aria-labelledby="c13">
       <div class="emp-head reveal">
         <div>
           <p class="period">05.2013 – 09.2022</p>
-          <h2 id="c12">ITMAGINATION</h2>
+          <h2 id="c13">ITMAGINATION</h2>
           <p class="role" data-en="Software Engineer">Inżynier oprogramowania</p>
         </div>
         <p class="about" data-en="Building software in .NET and JavaScript, business process modelling, architecture design and shared base classes and services. Direct client contact and, in one project, team coordination.">Współtworzenie oprogramowania w .NET i JavaScript, modelowanie procesów biznesowych, projektowanie architektury, rozwój wspólnych klas bazowych i serwisów. Kontakt z klientem, a w jednym z projektów także koordynacja pracy zespołu.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="angular net sql">
-          <div class="proj-top"><span class="pnum">04</span></div>
+          <div class="proj-top"><span class="pnum">05</span></div>
           <h3 data-en="Marketing campaign management platform">Platforma do zarządzania kampaniami marketingowymi</h3>
+          
           <p class="desc" data-en="A system for managing marketing campaigns, integrated with external advertising and analytics platforms and tag management tools.">System wspierający zarządzanie kampaniami marketingowymi, zintegrowany z zewnętrznymi platformami reklamowymi, analitycznymi i narzędziami do zarządzania tagami.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Working with the client, gathering and structuring requirements, writing user stories.">Współpraca z klientem, zbieranie i porządkowanie wymagań, przygotowywanie User Stories.</li><li data-en="Business process modelling; designing and implementing the system architecture.">Modelowanie procesów biznesowych oraz opracowanie i implementacja architektury systemu.</li><li data-en="Building base classes and services.">Tworzenie klas bazowych i serwisów.</li><li data-en="Integrations with Google Ads, Campaign Manager, Google Analytics, Display &amp; Video 360, Google Tag Manager, Adform and OnAudience.">Integracja z Google Ads, Campaign Manager, Google Analytics, Display & Video 360, Google Tag Manager, Adform i OnAudience.</li><li data-en="Setting up the CI/CD pipeline.">Konfiguracja procesu CI/CD.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET Core</li><li>ASP.NET Core</li><li>Angular</li><li>PostgreSQL</li><li>Identity Server</li><li>Entity Framework</li><li>MediatR</li><li>Redis</li><li>RabbitMQ</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="angular net sql">
-          <div class="proj-top"><span class="pnum">05</span></div>
+          <div class="proj-top"><span class="pnum">06</span></div>
           <h3 data-en="Insurance pricing survey system">System ankiet do wyceny ubezpieczeń</h3>
+          
           <p class="desc" data-en="Surveys feeding an algorithm that proposes motor insurance prices (third-party liability and comprehensive). Integrated with many systems, including the Insurance Guarantee Fund (UFG). Surveys were split into strictly validated, interdependent steps.">Ankiety, na podstawie których powstał algorytm proponowania cen ubezpieczeń OC i AC. System integrował się z wieloma systemami, w tym z Ubezpieczeniowym Funduszem Gwarancyjnym (UFG). Ankiety były podzielone na ściśle walidowane, powiązane ze sobą kroki.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Building base classes and services.">Tworzenie klas bazowych i serwisów.</li><li data-en="Integrations with the internal Identity Server, UFG and the data collection system.">Integracja z wewnętrznym Identity Server, UFG i systemem zbierania danych.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET Core</li><li>ASP.NET Core</li><li>Angular</li><li>MS SQL</li><li>Identity Server</li><li>Entity Framework Core</li><li>Redis</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="angular net sql">
-          <div class="proj-top"><span class="pnum">06</span></div>
+          <div class="proj-top"><span class="pnum">07</span></div>
           <h3 data-en="Document management system (DMS) for a large corporation">System obiegu dokumentów (DMS) dla dużej korporacji</h3>
+          
           <p class="desc" data-en="An extensive document workflow system – from sales and purchase invoices, through confidential company data, to marketing materials. Split into modules with a dedicated workflow per document type, plus an admin module for managing permissions at every step.">Rozbudowany system obiegu dokumentów – od faktur sprzedażowych i zakupowych, przez poufne dane firmy, po materiały marketingowe. Podzielony na moduły z osobnym workflow dla każdego rodzaju dokumentu oraz z modułem administracyjnym do zarządzania uprawnieniami na każdym kroku.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Building base classes and services.">Tworzenie klas bazowych i serwisów.</li><li data-en="Integrations with internal network resources, internal mail and Active Directory.">Integracja z wewnętrznymi zasobami sieciowymi, pocztą wewnętrzną i Active Directory.</li><li data-en="Implementing features based on analysts’ diagrams.">Realizacja zadań na podstawie diagramów przygotowanych przez analityków.</li><li data-en="Supporting the team at every stage of the project.">Wspieranie zespołu na każdym etapie projektu.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET Core</li><li>ASP.NET Core</li><li>Angular</li><li>MS SQL</li><li>Entity Framework Core</li><li>Redis</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="angular typescript net sql azure">
-          <div class="proj-top"><span class="pnum">07</span><span class="tag" data-en="Lead role">Rola wiodąca</span></div>
+          <div class="proj-top"><span class="pnum">08</span><span class="tag" data-en="Lead role">Rola wiodąca</span></div>
           <h3 data-en="CMS, website, mobile app and REST API">CMS, strona WWW, aplikacja mobilna i REST API</h3>
+          
           <p class="desc" data-en="An integrated solution spanning a CMS, a website, a mobile app and a REST API layer. The project covered architecture and the setup and maintenance of cloud environments.">Zintegrowane rozwiązanie obejmujące system CMS, serwis internetowy, aplikację mobilną i warstwę REST API. Projekt obejmował rozwój architektury oraz konfigurację i utrzymanie środowisk chmurowych.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing and implementing the system architecture; full-scope client collaboration.">Opracowanie i implementacja architektury systemu oraz pełna współpraca z klientem.</li><li data-en="Setting up CI/CD, Microsoft Azure environments and Git Flow version control.">Konfiguracja CI/CD, środowisk Microsoft Azure i kontroli wersji w modelu Git Flow.</li><li data-en="Unit and integration testing of business logic.">Testy jednostkowe i integracyjne logiki biznesowej.</li><li data-en="Overseeing team progress and assigning tasks.">Nadzorowanie postępów zespołu i rozdzielanie zadań.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET Core</li><li>ASP.NET Core</li><li>C#</li><li>Entity Framework Core</li><li>SQL Server</li><li>PostgreSQL</li><li>Angular</li><li>TypeScript</li><li>MediatR</li><li>NLog</li><li>Git</li><li>NUnit</li><li>Azure DevOps</li><li>Azure ExpressRoute</li><li>Azure App Service</li><li>Docker</li><li>Load Balancer</li><li>API Gateway</li></ul>
         </article>
         <article class="proj card reveal" data-tags="angular net sql">
-          <div class="proj-top"><span class="pnum">08</span></div>
+          <div class="proj-top"><span class="pnum">09</span></div>
           <h3 data-en="Car sharing – end-to-end solution with a mobile app">Carsharing – kompleksowe rozwiązanie z aplikacją mobilną</h3>
+          
           <p class="desc" data-en="A system for a per-minute car rental company. I was responsible for integrating with the cars’ on-board computers and live monitoring of location, speed, sensor status, locking and engine start. The data drove alerts, notifications and reports supporting rental operations.">System dla firmy wynajmującej auta na minuty. Odpowiadałem za integrację z komputerami samochodów i bieżące monitorowanie parametrów: lokalizacji, prędkości, stanu czujników, otwarcia i zamknięcia auta czy uruchomienia silnika. Na tej podstawie system generował alerty, powiadomienia i raporty wspierające zarządzanie wynajmem.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Building base classes and services.">Tworzenie klas bazowych i serwisów.</li><li data-en="Integration with on-board computers and data collection.">Integracja z komputerami aut i zbieranie danych.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>.NET Core</li><li>ASP.NET Core</li><li>Angular</li><li>MS SQL</li><li>Identity Server</li><li>Entity Framework Core</li><li>Redis</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="net sql">
-          <div class="proj-top"><span class="pnum">09</span></div>
+          <div class="proj-top"><span class="pnum">10</span></div>
           <h3 data-en="ERP system">System ERP</h3>
+          
           <p class="desc" data-en="Development of an ERP system – implementing the UI and business logic based on analytical documentation and the existing infrastructure.">Rozwój systemu ERP – implementacja interfejsu użytkownika i logiki biznesowej w oparciu o dokumentację analityczną i istniejącą infrastrukturę.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Implementing screens and business logic.">Implementacja ekranów i logiki biznesowej.</li><li data-en="Designing the database architecture.">Przygotowanie architektury bazy danych.</li><li data-en="Integrating modules via the NServiceBus message bus.">Integracja modułów przez szynę NServiceBus.</li><li data-en="Unit and integration testing.">Testy jednostkowe i integracyjne.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>C#</li><li>ASP.NET</li><li>SQL Server</li><li>NHibernate</li><li>Castle Windsor</li><li>Knockout</li><li>jQuery</li><li>NServiceBus</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="net sql">
-          <div class="proj-top"><span class="pnum">10</span></div>
+          <div class="proj-top"><span class="pnum">11</span></div>
           <h3 data-en="Loyalty card system for a fuel industry leader">System kart rabatowych dla lidera branży paliwowej</h3>
+          
           <p class="desc" data-en="A system handling discount card processes. Work covered feature implementation, module integration and presenting milestones to the client.">System obsługujący procesy związane z kartami rabatowymi. Prace obejmowały implementację funkcjonalności, integrację modułów i prezentowanie klientowi kolejnych etapów.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Implementing screens and business logic.">Implementacja ekranów i logiki biznesowej.</li><li data-en="Database architecture and module integration via NServiceBus.">Architektura bazy danych i integracja modułów przez NServiceBus.</li><li data-en="Unit and integration testing; milestone demos for the client.">Testy jednostkowe i integracyjne oraz prezentacje etapów u klienta.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>C#</li><li>ASP.NET</li><li>SQL Server</li><li>NHibernate</li><li>Castle Windsor</li><li>Knockout</li><li>jQuery</li><li>NServiceBus</li><li>WCF</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="net sql">
-          <div class="proj-top"><span class="pnum">11</span></div>
+          <div class="proj-top"><span class="pnum">12</span></div>
           <h3 data-en="Factoring system for a credit information bureau">System faktoringowy dla Biura Informacji Gospodarczej</h3>
+          
           <p class="desc" data-en="Development of a factoring system with external integrations, including an SMS gateway and web services.">Rozwój systemu faktoringowego z integracjami zewnętrznymi, w tym bramką SMS i usługami webowymi.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Implementing the UI and business logic.">Implementacja interfejsu i logiki biznesowej.</li><li data-en="Database architecture and module integration via NServiceBus.">Architektura bazy danych i integracja modułów przez NServiceBus.</li><li data-en="Integrating the SMS gateway and external web services.">Integracja bramki SMS i zewnętrznych serwisów webowych.</li><li data-en="Unit and integration testing; milestone demos for the client.">Testy jednostkowe i integracyjne oraz prezentacje etapów klientowi.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>C#</li><li>ASP.NET MVC</li><li>SQL Server</li><li>NHibernate</li><li>Castle Windsor</li><li>Knockout</li><li>jQuery</li><li>NServiceBus</li><li>WCF</li><li>NLog</li><li>Git</li><li>NUnit</li></ul>
         </article>
         <article class="proj card reveal" data-tags="net sql">
-          <div class="proj-top"><span class="pnum">12</span></div>
+          <div class="proj-top"><span class="pnum">13</span></div>
           <h3 data-en="Support and development for a pharmaceutical industry leader">Utrzymanie i rozwój systemów dla lidera branży farmaceutycznej</h3>
+          
           <p class="desc" data-en="Ongoing support and maintenance of around 30 internal applications: fleet management, fuel invoice settlement, product sample inventory and IT help desk.">Bieżące wsparcie i utrzymanie około 30 aplikacji wewnętrznych: zarządzanie flotą samochodów, rozliczanie faktur za paliwo, zarządzanie stanem magazynowym próbek produktów, IT help desk.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Handling tickets on a dedicated platform and actively monitoring applications.">Obsługa zgłoszeń na dedykowanej platformie i aktywny monitoring aplikacji.</li><li data-en="Liaising with the client and distributors.">Kontakt z klientem i dystrybutorami.</li><li data-en="Analysing and resolving issues or routing them to the right people.">Analiza i rozwiązywanie problemów lub kierowanie ich do właściwych osób.</li></ul>
@@ -506,27 +541,29 @@
         </article>
       </div>
     </section>
-    <section class="employer" aria-labelledby="c14">
+    <section class="employer" aria-labelledby="c15">
       <div class="emp-head reveal">
         <div>
           <p class="period">10.2011 – 03.2013</p>
-          <h2 id="c14">SW Research</h2>
+          <h2 id="c15">SW Research</h2>
           <p class="role" data-en="Software Engineer">Inżynier oprogramowania</p>
         </div>
         <p class="about" data-en="Designing, building and developing applications in PHP, JavaScript and C#, coordinating projects, database design, testing and quality assurance.">Projektowanie, realizacja i rozwój aplikacji w PHP, JavaScript i C#, koordynowanie projektów, projektowanie baz danych oraz testowanie i zapewnianie jakości.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="sql php">
-          <div class="proj-top"><span class="pnum">13</span><span class="tag" data-en="Lead role">Rola wiodąca</span></div>
+          <div class="proj-top"><span class="pnum">14</span><span class="tag" data-en="Lead role">Rola wiodąca</span></div>
           <h3>Students Watch</h3>
+          
           <p class="desc" data-en="An online survey builder with a companion website. An extensive system for building networks of interdependent questions and collecting survey data for internal use.">Aplikacja do tworzenia ankiet internetowych wraz z powiązaną stroną WWW. Rozbudowany system tworzenia sieci zależnych od siebie pytań i zbierania danych z ankiet na użytek wewnętrzny.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing the whole system end to end, including the technology choice.">Zaprojektowanie całego systemu od A do Z, łącznie z wyborem technologii.</li><li data-en="Building and developing the survey builder.">Implementacja i rozwój aplikacji do tworzenia ankiet.</li><li data-en="Building and developing the website.">Implementacja i rozwój strony internetowej.</li></ul>
           <ul class="chips small" aria-label="Technologie" data-en-aria="Technologies"><li>PHP</li><li>Zend Framework</li><li>MySQL</li><li>JavaScript</li><li>jQuery</li></ul>
         </article>
         <article class="proj card reveal" data-tags="net">
-          <div class="proj-top"><span class="pnum">14</span></div>
+          <div class="proj-top"><span class="pnum">15</span></div>
           <h3>SWExplorer</h3>
+          
           <p class="desc" data-en="A desktop application generating reports from online research: it wrote plain-language summaries of results, added charts and assembled a print-ready document.">Aplikacja desktopowa generująca raporty z badań internetowych: tworzyła opisy słowne wyników, dodawała wykresy i składała gotowy do druku dokument.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Building and developing the reporting application.">Implementacja i rozwój aplikacji raportującej.</li></ul>
@@ -534,19 +571,20 @@
         </article>
       </div>
     </section>
-    <section class="employer" aria-labelledby="c15">
+    <section class="employer" aria-labelledby="c16">
       <div class="emp-head reveal">
         <div>
           <p class="period">07.2011 – 09.2011</p>
-          <h2 id="c15">Siemens IT Solutions and Services</h2>
+          <h2 id="c16">Siemens IT Solutions and Services</h2>
           <p class="role">Software Developer</p>
         </div>
         <p class="about" data-en="Designing and developing .NET applications, database design and extending existing solutions.">Projektowanie i rozwój aplikacji .NET, projektowanie baz danych oraz rozbudowa istniejących rozwiązań.</p>
       </div>
       <div class="proj-grid">
         <article class="proj card reveal" data-tags="net">
-          <div class="proj-top"><span class="pnum">15</span></div>
+          <div class="proj-top"><span class="pnum">16</span></div>
           <h3 data-en="Internal applications and tools">Aplikacje i narzędzia wewnętrzne</h3>
+          
           <p class="desc" data-en="Tools supporting ticket handling and internal work: a server log parser, a RIA application for Siemens product complaints, and smaller utilities such as an HTML and JavaScript editor.">Rozwiązania wspierające obsługę zgłoszeń i pracę wewnętrzną: parser logów serwera, aplikacja RIA do zgłaszania reklamacji produktów Siemens oraz mniejsze narzędzia, m.in. edytor HTML i JavaScript.</p>
           <h4 data-en="My contribution">Mój udział</h4>
           <ul class="tasks"><li data-en="Designing, building and extending .NET applications.">Projektowanie, rozwój i rozbudowa aplikacji .NET.</li><li data-en="Database design.">Projektowanie baz danych.</li><li data-en="Developing the complaints RIA app with a reports and documents module.">Rozwój aplikacji RIA do reklamacji z modułem raportów i dokumentów.</li><li data-en="Building internal tools.">Tworzenie narzędzi na wewnętrzny użytek.</li></ul>
